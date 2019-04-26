@@ -1,0 +1,1 @@
+The binary for [LinTIMaT](https://github.com/jessica1338/LinTIMaT/blob/master/bin/LinTIMaT.jar) can be directly downloaded and used. 
