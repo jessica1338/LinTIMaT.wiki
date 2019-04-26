@@ -1,0 +1,1 @@
+**LinTIMaT** runs on single-cell RNA-seq data where each cell has lineage recordings in terms of CRISPR-Cas9 induced mutated barcodes. If the RNA-seq data consists of raw reads, the instruction regarding how to calculate continuous expression based on RNA-seq raw reads can be found in many other studies, such as [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4728800/). 
