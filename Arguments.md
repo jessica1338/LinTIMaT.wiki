@@ -1,0 +1,8 @@
+### Compulsory Arguments
+* `-i <filename>` Replace `<filename>` with the path to the input file prepared following the instructions [here](https://github.com/jessica1338/LinTIMaT/wiki/Input-File).
+* `-gf <filename>` Replace `<filename>` with the path to the file that contains the list of genes sorted in descending order of their variability. Each row of this file represents a gene name. 
+* `-gc <Integer>` Replace `<Integer>` with the number of top variable genes to be used for likelihood computation. We used top 2000 genes in our study.
+* `-ob <filename>` Replace `<filename>` with the path to the output file for writing the reconstructed binary lineage tree in Newick format.
+* `-on <filename>` Replace `<filename>` with the path to the output file for writing the reconstructed non-binary lineage tree and information for visualizing the lineage tree. This file is used for generating the JSON file required for visualizing the lineage tree.
+
+### Optional Arguments
