@@ -6,4 +6,5 @@
      1. NONE - when no mutation is observed on this site
      2. Deletion length and position
      3. Insertion length and position  
+
 **An Example Mutated Barcode** - Assuming there are 4 possible sites for mutation, one possible mutation string can be NONE-10D+113-NONE-5I+256+ATCGA. This indicates that sites 1 and 3 do not contain any mutation, at site 2, there is a deletion of 10 bp occurring at position 113, at site 4, there is an insertion of 5 bp (ATCGA) at position 256.
