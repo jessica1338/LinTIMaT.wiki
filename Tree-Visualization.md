@@ -4,7 +4,7 @@ Individual lineage trees for zebrafishes ZF1 and ZF3 and the consensus lineage t
 * The nodes on each of these trees also hold additional information such as proportion of different cell types or mutations associated with the node. The additional information on a node can be seen by clicking on the node in the tree.  
 * The source code for visualizing the json files for each tree is in [docs](https://github.com/jessica1338/LinTIMaT/tree/master/docs) folder of this repository.
 * The python2 scripts for reproducing the json files for these trees from LinTIMaT output are provided in the folder [visualization](https://github.com/jessica1338/LinTIMaT/tree/master/visualization). See [here](http://htmlpreview.github.io/?https://github.com/jessica1338/LinTIMaT/blob/master/visualization/reproducing_LinTIMaT_tree_json.html) for the codes in the html output of jupyter notebook.
-* By executing the command `python reproducing_LinTIMaT_tree_json.py` from the folder LinTIMaT/visualization, the same json files that are present in the LinTIMaT/docs/tree_data folder can be generated.
+* By executing the command `python reproducing_LinTIMaT_tree_json.py` from the folder LinTIMaT/visualization, the same json files that are present in the `LinTIMaT/docs/tree_data` folder can be generated.
 
 ### Visualizing Lineage Trees Inferred by LinTIMaT for a Dataset
 The lineage tree reconstructed by LinTIMaT for any dataset can be visualized with the provided python script after necessary modifications. Followings steps are required for visualizing: 
