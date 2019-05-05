@@ -8,4 +8,5 @@
 * [Input File](https://github.com/jessica1338/LinTIMaT/wiki/Input-File)
 * [Output Files](https://github.com/jessica1338/LinTIMaT/wiki/Output-Files)
 * [Arguments](https://github.com/jessica1338/LinTIMaT/wiki/Arguments)
+* [Example Usage](https://github.com/jessica1338/LinTIMaT/wiki/Example-Usage)
 * [Tree Visualization](https://github.com/jessica1338/LinTIMaT/wiki/Tree-Visualization)
