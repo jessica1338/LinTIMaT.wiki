@@ -12,7 +12,7 @@
 
 **Reconstructing Consensus Lineage**
 * [Input Files](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Input-Files)
-* [Arguments](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Input-Files)
+* [Arguments](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Arguments)
 * [Example Usage](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Example-Usage)
 
 **Visualizing Lineages**
