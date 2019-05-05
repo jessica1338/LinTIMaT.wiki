@@ -11,3 +11,4 @@
 * `-pi <Integer>` Replace `<Integer>` with the number of iterations after which the best achieved likelihood is to be printed to the standard output. This should be smaller than the total number of iterations used for each stage of the search.
 * `-exp <Integer>` Replace `<Integer>` with the number of iterations to use for inferring the cellular subtree for each barcode that harbors more than 2 cells. 
 * `-thr <Double>` Replace `<Double>` with the value of threshold to use for mutation log-likelihood. We used 0.01 in our study.
+* `-s <Integer>` Replace `<Integer>` with the value of seed for random number generation.
