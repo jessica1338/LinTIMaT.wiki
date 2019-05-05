@@ -11,7 +11,7 @@ java -cp LinTIMaT.jar scLineageTracing.consensus.SearchConsensus \
 -t data/ZF3_F6_bin_tree.newick \
 -o ZF1_ZF3_cons_lineage.txt \
 -iterT 100 -iter 200 -iterCut 80000 \
--r 0 -outDir data/ \
+-r 1 -outDir data/ \
 ```
 
 The input data files, lineage files and gene list files for the individuals should be in the same order. `ZF1_F3_bin_tree.newick` and `ZF3_F6_bin_tree.newick` are the binary lineages for ZF1 and ZF3 respectively.
