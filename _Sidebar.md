@@ -10,3 +10,8 @@
 * [Arguments](https://github.com/jessica1338/LinTIMaT/wiki/Arguments)
 * [Example Usage](https://github.com/jessica1338/LinTIMaT/wiki/Example-Usage)
 * [Tree Visualization](https://github.com/jessica1338/LinTIMaT/wiki/Tree-Visualization)
+
+**Reconstructing Consensus Lineage**
+* [Input Files](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Input-Files)
+* [Arguments](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Input-Files)
+* [Example Usage](https://github.com/jessica1338/LinTIMaT/wiki/Consensus-Lineage:-Example-Usage)
