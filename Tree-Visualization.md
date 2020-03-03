@@ -1,3 +1,5 @@
+The code for LinTIMaT tree visualization is modified from the visualization code from scGESTALT repository (https://github.com/aaronmck/SC_GESTALT)
+
 ### Visualizing Zebrafish Lineages
 Individual lineage trees for zebrafishes ZF1 and ZF3 and the consensus lineage tree for these two fishes can be visualized [here](https://jessica1338.github.io/LinTIMaT/).
 
